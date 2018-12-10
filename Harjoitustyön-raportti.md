@@ -20,3 +20,5 @@ Itse sisältö sivulla kuitenkin vielä pitkälti "lorem ipsumia".
 
 ## Arvosana-ehdotus
 Uskoisin työni olevan arvosanan 2 tai 3 luokkaa. Työn skaalautuvuudessa ja ulkönäössä paranneltavaa. Työssä on kuitenkin käytetty CSS-esiprosessoria, sekä Bootstrappia.
+
+_Olli Ruponen K2487_
