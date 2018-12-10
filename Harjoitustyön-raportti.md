@@ -2,7 +2,7 @@
 Toteutin web-visualisointi kurssille harjoitustyönä responsiivisen portfolio sivupohjan Bootstrap frameworkkia apuna käyttäen.
 
 ## Ajankäyttö
-Aikaa työssä kului eniten suunnittelussa, sekä Bootstrapin eri ominaisuuksiin tutustumisessa ja oppimisessa. En pitänyt kirjaa tunneista, mutta arviolta n. 15h.
+Aikaa työssä kului eniten suunnittelussa, sekä Bootstrapin eri ominaisuuksiin tutustumisessa ja oppimisessa. En pitänyt kirjaa tunneista, mutta arviolta n. 15h-20h.
 
 ## Käytetyt teknologiat
 HTML pohjaisen sivun toteutukseen käytin apuna Bootstrap nimistä frameworkkia. Bootstrapilla saa aikaan helposti responsiivista ja mobile first mallista jälkeä.
@@ -21,4 +21,4 @@ Itse sisältö sivulla kuitenkin vielä pitkälti "lorem ipsumia".
 ## Arvosana-ehdotus
 Uskoisin työni olevan arvosanan 2 tai 3 luokkaa. Työn skaalautuvuudessa ja ulkönäössä paranneltavaa. Työssä on kuitenkin käytetty CSS-esiprosessoria, sekä Bootstrappia.
 
-_Olli Ruponen K2487_
+_Olli Ruponen K2487 TTV16S2_
