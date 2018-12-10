@@ -11,6 +11,8 @@ SASS tuli itselle ihan uutena asiana, ja sen toiminnasta hyvän esimerkin sain s
 
 Käytin sivuston pohjalla valmista templatea, jota itse muokkailin mieleisemmän näköiseksi. GIT version hallintaa käytetty sivustoa koostettaessa. Iconeja sivulle tuotu FontAwesomea käyttäen ja sivulla käytetty fontti valittu Google Fonts sivulta.
 
+Sivulla myös "ota yhteyttä" lomake, mutta tällä ei toiminnallisuutta vielä.
+
 ## Mietteitä työn kulusta ja mitä opin
 Aloitin työn myöhään, mutta sain kuitenkin omasta mielestäni toimivan ja jokseenkin näyttävän portfolio pohjan luotua. Aluksi oli hieman hankaluuksia GIT:n kanssa, mutta vaikeuksien kautta oppien senkin käyttö alkoi onnistumaan.
 
